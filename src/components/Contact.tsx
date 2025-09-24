@@ -43,7 +43,7 @@ const Contact: React.FC = () => {
                 Complete your registration instantly via Razorpay. If you need assistance, reach out using the contact options.
               </p>
               <a
-                href="https://rzp.io/l/aimasters-register"
+                href="https://rzp.io/rzp/02YWmrZ"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex justify-center items-center bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-bold py-4 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/25"

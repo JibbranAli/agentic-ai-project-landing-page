@@ -34,7 +34,7 @@ const Navigation: React.FC = () => {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <div className="flex items-center gap-3">
-            <img src="/images/WHITE LW.png" alt="LW Logo" className="h-8 w-auto object-contain drop-shadow" />
+            <img src="/images/WHITE%20LW.png" alt="LW Logo" className="h-8 w-auto object-contain drop-shadow" />
             <span className="text-xl font-bold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
               AI Masters
             </span>
@@ -51,12 +51,14 @@ const Navigation: React.FC = () => {
                 {item.name}
               </button>
             ))}
-            <button
-              onClick={() => scrollToSection('pricing')}
+            <a
+              href="https://rzp.io/rzp/02YWmrZ"
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-6 py-2 rounded-full transition-all duration-300 transform hover:scale-105"
             >
               Register
-            </button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}
@@ -80,13 +82,15 @@ const Navigation: React.FC = () => {
                 {item.name}
               </button>
             ))}
-            <button
-              onClick={() => scrollToSection('pricing')}
+            <a
+              href="https://rzp.io/rzp/02YWmrZ"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-full mt-4 mx-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white py-2 rounded-full transition-all duration-300"
               style={{ width: 'calc(100% - 2rem)' }}
             >
               Register
-            </button>
+            </a>
           </div>
         )}
       </div>

@@ -21,7 +21,7 @@ const Trainer: React.FC = () => {
               <div className="relative">
                 <div className="aspect-square bg-gradient-to-br from-purple-600/30 to-pink-600/30 rounded-2xl border border-purple-500/30 overflow-hidden group-hover:border-purple-400/50 transition-all duration-300">
                   <img
-                    src={"/images/Vimal Sir's .jpg"}
+                    src={"/images/Vimal%20Sir%27s%20.jpg"}
                     alt="Vimal Daga"
                     className="w-full h-full object-cover"
                     loading="lazy"

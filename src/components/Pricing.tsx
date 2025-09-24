@@ -87,12 +87,14 @@ const Pricing: React.FC = () => {
               </div>
 
               {/* CTA Button */}
-              <button
-                onClick={() => scrollToSection('contact')}
-                className="w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/25 group-hover:animate-pulse"
+              <a
+                href="https://rzp.io/rzp/02YWmrZ"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full inline-flex justify-center items-center bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-bold py-4 px-8 rounded-full transition-all duration-300 transform hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/25 group-hover:animate-pulse"
               >
                 Register Now - Secure Your Spot!
-              </button>
+              </a>
             </div>
           </div>
         </div>

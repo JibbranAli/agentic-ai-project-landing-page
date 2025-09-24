@@ -9,6 +9,7 @@ import Contact from './components/Contact';
 import Navigation from './components/Navigation';
 import { useScrollAnimations } from './hooks/useScrollAnimations';
 import Footer from './components/Footer';
+import MobileReserveFAB from './components/MobileReserveFAB';
 
 function App() {
   useScrollAnimations();
@@ -24,6 +25,7 @@ function App() {
       <Schedule />
       <Contact />
       <Footer />
+      <MobileReserveFAB />
     </div>
   );
 }
